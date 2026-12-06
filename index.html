@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>UDHarvard — Di lo que piensas</title>
+<meta name="description" content="Escribe lo que piensas con un nombre inventado. ¡Anonimo!">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230071e3'/%3E%3Ctext x='16' y='23' font-size='21' font-weight='700' text-anchor='middle' fill='white' font-family='sans-serif'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="aura" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#">Voces</a>
+    <a class="nav-cta" href="#publicar">Escribir</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Di UDHarvard<br><span class="grad">Nadie tiene que saber quién eres.</span></h1>
+    <p class="lead">Inventa un nombre, escribe en 280 caracteres y descubre lo que otras personas se atreven a decir.</p>
+    <a class="btn" href="#publicar">Escribir una voz</a>
+  </section>
+
+  <section id="publicar" class="card composer">
+    <form id="form" autocomplete="off" novalidate>
+      <label class="fld"><span>¿Quien quieres ser hoy?</span>
+        <input id="name" maxlength="24" placeholder="Por ejemplo, El señor de la noche"></label>
+      <label class="fld"><span>Tu voz</span>
+        <textarea id="text" maxlength="280" rows="3" placeholder="¿Qué tienes en la cabeza?"></textarea></label>
+      <div class="row">
+        <div class="meter"><i></i><span id="count">0/280</span></div>
+        <button id="send" class="btn" disabled><span>Publicar</span></button>
+      </div>
+    </form>
+  </section>
+
+  <section id="explorar" class="explore">
+    <div class="bar">
+      <div class="tabs" role="tablist" aria-label="Ordenar voces">
+        <i class="ind"></i>
+        <button class="tab" role="tab" data-sort="trending" aria-selected="true">Tendencias</button>
+        <button class="tab" role="tab" data-sort="recent" aria-selected="false">Recientes</button>
+        <button class="tab" role="tab" data-sort="random" aria-selected="false">Aleatorios</button>
+      </div>
+    </div>
+    <div id="feed" class="feed" aria-live="polite"></div>
+  </section>
+</main>
+
+<footer>Demo: las voces viven solo en tu navegador y se borran al recargar.</footer>
+<div id="toast" role="status"></div>
+
+<script src="js/data.js" defer></script>
+<script src="js/store.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>
